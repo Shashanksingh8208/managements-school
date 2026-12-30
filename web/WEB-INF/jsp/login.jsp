@@ -162,7 +162,7 @@
             </f:form>
 
             <div class="login-help">
-                <a href="user_registration.htm">Register</a>
+                <a href="#" title="Contact your administrator for help">Need help?</a> &nbsp;|&nbsp; <a href="user_registration.htm">Register</a>
             </div>
         </div>
 
